@@ -1,0 +1,8 @@
+INFO     tests.test_feedback_post:test_feedback_post.py:18 Step 1: Sending POST request to /feedback
+INFO     utils.api_client:api_client.py:17 Initiating POST request to: http://rapid-priors-public-rest-api.sandpit3.rapid-sys.com/feedback
+INFO     utils.api_client:api_client.py:26 Response Received. Status: 201
+INFO     tests.test_feedback_post:test_feedback_post.py:26 Step 2: Validating Module Reference and Name Mapping
+INFO     tests.test_feedback_post:test_feedback_post.py:35 Step 3: Validating Health Site Reference and Code Mapping
+INFO     tests.test_feedback_post:test_feedback_post.py:42 Step 4: Validating Health System Reference and Code Mapping
+INFO     tests.test_feedback_post:test_feedback_post.py:49 Step 5: Validating Nested Study Identifiers
+INFO     tests.test_feedback_post:test_feedback_post.py:62 Step 6: Verifying Server-Generated Fields

@@ -1,0 +1,31 @@
+{
+    "comments": "Test insert Disagree",
+    "feedbackType": "Disagree",
+    "healthSiteCode": "dv_priors_e2e",
+    "healthSiteReference": "Organization/9a3d7c1d-2bd7-4dcc-bcd1-da17509e229a",
+    "healthSystemCode": "prior_62",
+    "healthSystemReference": "Organization/4ca69a5e-bbcb-4f88-b624-1e20e9ce1962",
+    "jobManagerTaskId": "Test Task ID2",
+    "moduleReference": "Device/e48159ff-f61e-4151-8918-4b7e7df20bf3",
+    "moduleName": "CINA_IPE",
+    "moduleVersion": "1.0.1",
+    "patientReference": "Patient/304903",
+    "patientIdentifier": "NMPCO4YV4T",
+    "reference": "Observation/67fccc0c-6629-4e53-b046-331da1ad6417",
+    "studyIdentifiers": [
+        {
+            "isPrimaryStudy": true,
+            "studyReference": "ImagingStudy/2e113a23-6524-45ad-8d2e-a458236c0689",
+            "studyInstanceUid": "1.2.826.0.1.3680043.8.498.20933915022101452390636745921312415313",
+            "seriesIdentifiers": [
+                {
+                    "isPrimarySeries": true,
+                    "seriesInstanceUid": "1.2.826.0.1.3680043.8.498.75458296714246144875120619239923498812",
+                    "seriesDescription": "PE"
+                }
+            ]
+        }
+    ],
+    "submitDt": "2025-12-04T12:19:15.853Z",
+    "userId": "Pranlin"
+}
